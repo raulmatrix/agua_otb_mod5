@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "281345626658",
+    "project_id": "cobro-agua-otb",
+    "storage_bucket": "cobro-agua-otb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:281345626658:android:2afd045c7a93900f59f07b",
+        "android_client_info": {
+          "package_name": "com.example.otb_agua"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFkzdsYE5Z6Gs2E0MLaX2k4YN9PMku7oE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
